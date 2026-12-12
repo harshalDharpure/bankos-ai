@@ -1,16 +1,14 @@
 # BankOS AI
 
-Agent-assisted banking workflows with explicit permissions and human approval.
+A simulated approval workflow for a fictional bank transfer.
 
-> **Status: planned.** This repository is a starting point. It does not yet contain a working application, model, tests, or a live deployment.
+> **Status: local interview prototype.** Deterministic workflow simulation only: no AI agents, real accounts, authentication, or real transactions.
 
-## First milestone
+## Run locally
 
-Design a simulated banking environment, auditable workflows, and controlled agent tools.
+Requires Python 3.10 or newer and no external dependencies. Run `python app.py`, then open http://127.0.0.1:8000. Run `python -m unittest -v` for the scenario tests.
 
-## Progress and evidence
-
-Implementation and verification results will be added as work is completed. There are no measured benchmarks or public demo URLs to report yet.
+The public handler supports only predefined fictional scenarios. It stores no data and performs no external actions. It has not yet been deployed or verified.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
